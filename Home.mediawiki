@@ -1,0 +1,6 @@
+## PROYECTOS PARA ESP8266 Y ESP32
+
+Todo lo que hay en este repositorio se utilizará para proyectos relacionados con el esp8266 y ESP32. Hay desde codigo implementado para cada uno de los controladores, como aplicacion para android y diseños de kicad para circuitos impresos.
+
+
+
