@@ -12,7 +12,7 @@ La comunicación se realiza sin establecimiento de sesión. Cada dispositivo se 
 
 ## Formato de los mensajes.
 
-### Formato de la cabecera.
+### Comando
 
 Todos los mensajes tienen una parte común y una parte específica dependiendo de la caracteristica del dispositivo y la petición que proceda para cada dispositivo.
 
@@ -36,7 +36,32 @@ La información mas relevante de la cabecera es la siguiente:
   }
 }`
 
+### Respuesta
+
 Las respuestas a los comandos siguen la siguiente secuencia:
+`{
+        "idDevice":     "8CCE4EFC0915",
+        "device":       0,
+        "otaVersion":   "2206251749",
+        "date": "28/09/2022 12:48:13",
+        "token":        "0ff300c6-49c9-47da-a4f5-a60d7bae50eb",
+        "dlgComando":   51,
+        "estadoRele":   0,
+        "deviceState":  4,
+        "programmerState":      1,
+        "dlgResultCode":        200
+}
+`
+La respuesta llevará siempre los siguientes parámetros obligatorios.
+**idDevice:** Identidad del dispositivo. Intimamente ligado a los topics de publicación y suscripcion.
+**device**: Tipo de dispositivo que responde a la peticion. 
+**otaVersion**: Versión del dispositivo. La logica viene dada por el año, mes, dia, hora, minuto de la compilacion que generó la version.
+**token** : Identificador de la petición.
+**dlgComando**: Comando ejecutado en la peticion.
+**dlgResultCode**: Resultado de la peticion. Ok será un 200. Cualquier otro resultado enviado por el dispositivo debe ser interpretado como un error en la ejecucion.
+
+El resto de parámetros enviados dependerán del tipo de dispositivo, su funcionalidad y el comando asociado.
+
 
 
 
