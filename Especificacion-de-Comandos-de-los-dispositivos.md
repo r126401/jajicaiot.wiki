@@ -62,6 +62,36 @@ La respuesta llevará siempre los siguientes parámetros obligatorios.
 
 El resto de parámetros enviados dependerán del tipo de dispositivo, su funcionalidad y el comando asociado.
 
+### Eventos espontaneos
+
+Son aquellos que envía el dispositivo de forma autonoma. Estos pueden ser:
+
+* **Mensajes de alarma.**
+
+Si el dispositivo detecta cualquier alarma establecida en el dispositivo, lo enviará para su reporte a la aplicación. En el caso de tratarse de un error que impida la comunicación, se proveen funciones para notificar el error por ejemplo con un led luminoso.
+
+* **Mensajes de Informacion**
+
+Son aquellos enviados por el dispositivo para informar a la aplicacion. Por ejemplo, un cambio de estado de un interruptor wifi, o un cambio de temperatura en sensor.
+
+Se indica un ejemplo de este envío de informacion:
+
+`{
+        "idDevice":     "4C75250214E6",
+        "device":       1,
+        "otaVersion":   "2209251454",
+        "date": "28/09/2022 12:49:14",
+        "tipoReport":   6,
+        "programmerState":      1,
+        "deviceState":  0,
+        "temperatura":  25.375,
+        "humedad":      5,
+        "dlgResultCode":        200
+}
+`
+
+
+
 
 
 
