@@ -76,6 +76,7 @@ Son aquellos enviados por el dispositivo para informar a la aplicacion. Por ejem
 
 Se indica un ejemplo de este envío de informacion:
 
+
 `{
         "idDevice":     "4C75250214E6",
         "device":       1,
