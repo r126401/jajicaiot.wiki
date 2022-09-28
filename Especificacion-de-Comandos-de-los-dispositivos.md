@@ -6,8 +6,8 @@ La comunicación se realiza sin establecimiento de sesión. Cada dispositivo se 
 
 ## Tipos de eventos de comunicación
 
-### 1. Comándos. Los dispositivos son capaces de recibir un set de comandos orientados a la petición de informacion al dispositivo.
-### 2. Mensajes espontaneos. Son mensajes enviados por los dispositivos para reportar la informacion específica o alarmado por anomalias de funcionamiento detectados en el propio dispositivo.
+1. Comándos. Los dispositivos son capaces de recibir un set de comandos orientados a la petición de informacion al dispositivo.
+2. Mensajes espontaneos. Son mensajes enviados por los dispositivos para reportar la informacion específica o alarmado por anomalias de funcionamiento detectados en el propio dispositivo.
 
 
 ## Formato de los mensajes.
@@ -19,8 +19,11 @@ Todos los mensajes tienen una parte común y una parte específica dependiendo d
 A continuación, se explican los parametros mas importantes.
 
 **token:** Es un valor que identifica la petición y debe ser única por cada peticion.
+
 **date:** La fecha de la petición
+
 **dlgComando:** Valor numérico y que el dispositivo interpretará como un comando reconocido al cual enviará una respuesta válida.
+
 **nombreComando**: Nombre del comando. Es un parámetro opcional ya que el dispositivo no realiza ninguna accion con este parametro.
 
 
@@ -39,6 +42,7 @@ La información mas relevante de la cabecera es la siguiente:
 ### Respuesta
 
 Las respuestas a los comandos siguen la siguiente secuencia:
+
 `{
         "idDevice":     "8CCE4EFC0915",
         "device":       0,
@@ -52,6 +56,7 @@ Las respuestas a los comandos siguen la siguiente secuencia:
         "dlgResultCode":        200
 }
 `
+
 La respuesta llevará siempre los siguientes parámetros obligatorios.
 **idDevice:** Identidad del dispositivo. Intimamente ligado a los topics de publicación y suscripcion.
 **device**: Tipo de dispositivo que responde a la peticion. 
