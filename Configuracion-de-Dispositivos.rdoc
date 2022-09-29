@@ -42,11 +42,15 @@ enum TIPO_DISPOSITIVO_IOT implements Serializable {
 
 === topicPublicacion
 
-Es el topic por el que la aplicacion va a enviar los comandos sobre el dispositivo.
+Es el topic por el que la aplicación va a enviar los comandos sobre el dispositivo.
 
 === topicSubscripcion
 
-Es el topic por el la aplicacion se va a suscribir para recibir los mensajes desde el dispositivo.
+Es el topic por el la aplicación se va a suscribir para recibir los mensajes desde el dispositivo.
+
+El resto de la información del dispositivo será leída en caliente ya que esta almacenada en ellos y no es relevante guardar su información en este momento.
+
+
 
 
 
