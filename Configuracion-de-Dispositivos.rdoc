@@ -1,8 +1,8 @@
-# Fichero de configuracion de dispositivos
+# Fichero de configuración de dispositivos
 
 La configuración de dispositivos se guarda en un fichero json que es leido por la aplicacion y a traves del cual se realiza la carga de los diferentes dispositivos.
 
-El formato del fichero de configuracion es la siguiente:
+El formato del fichero de configuración es la siguiente:
 
 `{
   "dispositivos": [
@@ -22,6 +22,33 @@ El formato del fichero de configuracion es la siguiente:
     }
   ]
 }`
+
+== Definición de los campos:
+
+=== nombreDispositivo
+
+Es el nombre que aparecerá en la aplicación identificando al dispositivo.
+
+=== idDevice
+
+Es el tipo de dispositivo. Actualmente:
+
+enum TIPO_DISPOSITIVO_IOT implements Serializable {
+    DESCONOCIDO(-1),
+    INTERRUPTOR(0),
+    TERMOMETRO(2),
+    CRONOTERMOSTATO(1),
+    SERVIDOR_OTA (100);
+
+=== topicPublicacion
+
+Es el topic por el que la aplicacion va a enviar los comandos sobre el dispositivo.
+
+=== topicSubscripcion
+
+Es el topic por el la aplicacion se va a suscribir para recibir los mensajes desde el dispositivo.
+
+
 
 
 
